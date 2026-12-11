@@ -3233,7 +3233,7 @@ window.referenceData = [
     "id": "235",
     "title": "Targeting the fear of gaining weight and body-related concerns in anorexia nervosa. Preliminary findings from a virtual reality randomized clinical trial",
     "authors": "Porras-García et al.",
-    "journal": "Journal Review of Cybertherapy and Telemedicine",
+    "journal": "Annual Review ofCybertherapy and Telemedicine",
     "year": "2020",
     "population": "",
     "interventions": [],
